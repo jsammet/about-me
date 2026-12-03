@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poster References</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #5a5a5a;
+    --accent: #002147;   /* Oxford Blue */
+    --rule: #b9d6f2;     /* Oxford Sky Blue */
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1722;
+      --text: #e8e8e8;
+      --muted: #a8a8a8;
+      --accent: #b9d6f2;
+      --rule: #2a3a52;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { color: var(--accent); font-size: 1.6rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 24px; padding-bottom: 16px; border-bottom: 2px solid var(--rule); }
+  ol { padding-left: 1.8em; margin: 0; }
+  li { margin-bottom: 14px; padding-left: 4px; }
+  li::marker { color: var(--accent); font-weight: 600; }
+  a { color: var(--accent); overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>References</h1>
+  <p class="sub">Sparse autoencoders on genomic foundation models (Enformer, Borzoi). Numbered as cited on the poster.</p>
+  <ol>
+    <li>Cunningham H, Ewart A, Riggs L, Huben R, Sharkey L. Sparse autoencoders find highly
+      interpretable features in language models. <em>ICLR</em> 2024.
+      <a href="https://arxiv.org/abs/2309.08600">arXiv:2309.08600</a>.</li>
+    <li>Simon E, Zou J. InterPLM: discovering interpretable features in protein language
+      models via sparse autoencoders. <a href="https://arxiv.org/abs/2412.12101">arXiv:2412.12101</a>, 2024.</li>
+    <li>Korsakova A, Kelley DR. Learning monosemantic features in multitask DNA regulatory
+      sequence models via sparse autoencoder decomposition. <em>NeurIPS</em> 2025 workshop.
+      <a href="https://arxiv.org/abs/2510.23802">arXiv:2510.23802</a>.</li>
+    <li>Linder J, Srivastava D, Yuan H, Agarwal V, Kelley DR. Predicting RNA-seq coverage from
+      DNA sequence as a unifying model of gene regulation. <em>Nat. Genet.</em> 2025.</li>
+    <li>Avsec Ž, Latysheva N, et al. Advancing regulatory variant effect prediction with
+      AlphaGenome. <em>Nature</em> 649, 1206–1218 (2026).</li>
+    <li>Avsec Ž, Agarwal V, Visentin D, et al. Effective gene expression prediction from
+      sequence by integrating long-range interactions. <em>Nat. Methods</em> 18, 1196–1203 (2021).</li>
+    <li>Kempynck N, et al. CREsted: modeling genomic and synthetic cell type-specific enhancers
+      across tissues and species. <em>Nat. Methods</em> 23 (2026). bioRxiv
+      <a href="https://doi.org/10.1101/2025.04.02.646812">doi:10.1101/2025.04.02.646812</a>.</li>
+    <li>Bussmann B, Leask P, Nanda N. BatchTopK sparse autoencoders.
+      <a href="https://arxiv.org/abs/2412.06410">arXiv:2412.06410</a>, 2024.</li>
+    <li>Rauluseviciute I, et al. JASPAR 2024: 20th anniversary of the open-access database of
+      transcription factor binding profiles. <em>Nucleic Acids Res.</em> 52, D174–D182 (2024).</li>
+    <li>ENCODE Project Consortium. Expanded encyclopaedias of DNA elements in the human and
+      mouse genomes. <em>Nature</em> 583, 699–710 (2020).</li>
+    <li>Fujita M, et al. Cell subtype-specific effects of genetic variation in the Alzheimer's
+      disease brain. <em>Nat. Genet.</em> 56, 605–614 (2024).
+      <a href="https://doi.org/10.1038/s41588-024-01685-y">doi:10.1038/s41588-024-01685-y</a>.</li>
+    <li>Kathail P, Shuai RW, Chung R, et al. Current genomic deep learning models display
+      decreased performance in cell type-specific accessible regions. <em>Genome Biol.</em> 25
+      (2024). <a href="https://doi.org/10.1186/s13059-024-03335-2">doi:10.1186/s13059-024-03335-2</a>.</li>
+  </ol>
+</main>
+</body>
+</html>
